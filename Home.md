@@ -292,5 +292,19 @@ volume_driver = cinder.volume.drivers.nfs.NfsDriver
 172.17.196.7:/mnt/cinder_storage
 ```
 
+Storage accessed from Controller through NFS 
+=============================================
+[heat-admin@cloud-controller-0 ~]$ df -h
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/sda3                          447G   52G  396G  12% /
+devtmpfs                            94G     0   94G   0% /dev
+tmpfs                               94G   54M   94G   1% /dev/shm
+tmpfs                               94G  4.2M   94G   1% /run
+tmpfs                               94G     0   94G   0% /sys/fs/cgroup
+tmpfs                               19G     0   19G   0% /run/user/979
+tmpfs                               19G     0   19G   0% /run/user/977
+tmpfs                               19G     0   19G   0% /run/user/1000
+*172.17.198.21:/mnt/cinder_storage  917G  398M  870G   1% /var/lib/cinder/mnt/ea2a87e081b12c86802d32cf5d8dcd8a*
+*172.17.198.24:/mnt/cinder_storage  917G   76M  871G   1% /var/lib/cinder/mnt/6a39498d93b521c140069ebc41ffc4e2*
 
 
